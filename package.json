@@ -1,0 +1,7 @@
+{
+  "name": "claude-code-tools",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
